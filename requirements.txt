@@ -1,0 +1,16 @@
+openwakeword
+onnxruntime
+numpy
+pyaudio
+pydub
+playsound==1.2.2
+pyautogui
+pygetwindow
+pycaw
+screen_brightness_control
+psutil
+requests
+comtypes
+python-dotenv
+pygame
+edge-tts

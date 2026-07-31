@@ -1,0 +1,1648 @@
+2026-07-11 16:29:07,634 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:29:16,173 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:29:16,285 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:29:16,290 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:29:17,022 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:29:17,023 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:29:21,120 [INFO] jarvis.wake_word: Wake word detected! (score=0.74)
+2026-07-11 16:29:21,257 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:29:23,525 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753163.wav
+2026-07-11 16:29:23,897 [INFO] jarvis.stt: Transcription: Waduh
+2026-07-11 16:29:24,125 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I didn't quite catch that. Could you please repeat?"}
+2026-07-11 16:29:30,177 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:29:37,613 [INFO] jarvis.wake_word: Wake word detected! (score=0.53)
+2026-07-11 16:29:37,747 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:29:40,373 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753180.wav
+2026-07-11 16:29:40,648 [INFO] jarvis.stt: Transcription: weather.
+2026-07-11 16:29:40,837 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'weather'}, 'speak': 'Checking the weather for you.'}
+2026-07-11 16:29:44,807 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:29:47,724 [INFO] jarvis.wake_word: Wake word detected! (score=0.79)
+2026-07-11 16:29:47,893 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:29:49,845 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753189.wav
+2026-07-11 16:29:50,102 [INFO] jarvis.stt: Transcription: time
+2026-07-11 16:29:50,275 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'time'}, 'speak': 'The current time is'}
+2026-07-11 16:29:50,277 [INFO] jarvis.actions: Time: 16:29
+2026-07-11 16:29:53,708 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:32:10,568 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:32:13,748 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:32:13,804 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:32:13,806 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:32:14,307 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:32:14,318 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:32:21,534 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-11 16:32:21,705 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:32:24,091 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753344.wav
+2026-07-11 16:32:24,422 [INFO] jarvis.stt: Transcription: time.
+2026-07-11 16:32:24,610 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'time'}, 'speak': 'Current time'}
+2026-07-11 16:32:24,613 [INFO] jarvis.actions: Time: 4:32 PM
+2026-07-11 16:32:28,588 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:32:32,664 [INFO] jarvis.wake_word: Wake word detected! (score=0.97)
+2026-07-11 16:32:32,797 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:32:35,183 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753355.wav
+2026-07-11 16:32:35,486 [INFO] jarvis.stt: Transcription: Open Discord.
+2026-07-11 16:32:35,980 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 16:32:36,038 [WARNING] jarvis.actions: No Start Menu match for 'discord'; trying as a raw command.
+2026-07-11 16:32:39,441 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:39:11,410 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:39:13,980 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:39:14,050 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:39:14,052 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:39:14,532 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:39:14,533 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:39:20,870 [INFO] jarvis.wake_word: Wake word detected! (score=0.97)
+2026-07-11 16:39:21,019 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:39:23,937 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753763.wav
+2026-07-11 16:39:24,232 [INFO] jarvis.stt: Transcription: open discord please
+2026-07-11 16:39:24,381 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 16:39:26,076 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 16:39:33,993 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:39:45,188 [INFO] jarvis.wake_word: Wake word detected! (score=0.92)
+2026-07-11 16:39:45,312 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:39:55,453 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753795.wav
+2026-07-11 16:39:56,020 [INFO] jarvis.stt: Transcription: Can you open Discord, please? Can you open Discord, please?
+2026-07-11 16:39:56,168 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 16:39:57,035 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 16:40:03,713 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:40:06,504 [INFO] jarvis.wake_word: Wake word detected! (score=0.91)
+2026-07-11 16:40:06,676 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:40:10,328 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753810.wav
+2026-07-11 16:40:10,600 [INFO] jarvis.stt: Transcription: Could you open Spotify please?
+2026-07-11 16:40:10,750 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'spotify'}, 'speak': 'Opening Spotify'}
+2026-07-11 16:40:11,622 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-11 16:40:18,396 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:40:26,154 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-11 16:40:26,293 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:40:28,496 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783753828.wav
+2026-07-11 16:40:28,754 [INFO] jarvis.stt: Transcription: You there?
+2026-07-11 16:40:28,976 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Yes, I'm here. How can I help you?"}
+2026-07-11 16:40:34,283 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:47:29,716 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:47:35,144 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:47:35,219 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:47:35,226 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:47:35,899 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:47:35,900 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:48:13,108 [INFO] jarvis.wake_word: Wake word detected! (score=0.51)
+2026-07-11 16:48:13,276 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:48:15,029 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754295.wav
+2026-07-11 16:48:15,394 [INFO] jarvis.stt: Transcription: Bye.
+2026-07-11 16:48:15,563 [INFO] jarvis.llm: LLM decision: {'action': 'close_app', 'params': {'app': 'jarvis'}, 'speak': 'Goodbye'}
+2026-07-11 16:48:17,063 [INFO] jarvis.actions: Closing app: jarvis.exe
+2026-07-11 16:48:20,345 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:48:23,148 [INFO] jarvis.wake_word: Wake word detected! (score=0.91)
+2026-07-11 16:48:23,273 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:48:24,958 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754304.wav
+2026-07-11 16:48:25,277 [INFO] jarvis.stt: Transcription: Terima kasih.
+2026-07-11 16:48:25,977 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Sama-sama'}
+2026-07-11 16:48:39,159 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:48:41,478 [INFO] jarvis.wake_word: Wake word detected! (score=0.55)
+2026-07-11 16:48:41,603 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:48:43,344 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754323.wav
+2026-07-11 16:48:43,673 [INFO] jarvis.stt: Transcription: Bye.
+2026-07-11 16:48:43,839 [INFO] jarvis.llm: LLM decision: {'action': 'close_app', 'params': {'app': 'jarvis'}, 'speak': 'Goodbye'}
+2026-07-11 16:48:44,766 [INFO] jarvis.actions: Closing app: jarvis.exe
+2026-07-11 16:48:47,596 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:48:48,798 [INFO] jarvis.wake_word: Wake word detected! (score=0.73)
+2026-07-11 16:48:48,922 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:48:51,758 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754331.wav
+2026-07-11 16:48:52,013 [INFO] jarvis.stt: Transcription: Are you there?
+2026-07-11 16:48:52,164 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Yes, I'm here."}
+2026-07-11 16:48:55,516 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:49:02,961 [INFO] jarvis.wake_word: Wake word detected! (score=0.88)
+2026-07-11 16:49:03,111 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:49:05,824 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754345.wav
+2026-07-11 16:49:06,099 [INFO] jarvis.stt: Transcription: Open Roblox.
+2026-07-11 16:49:06,256 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'roblox'}, 'speak': 'Opening Roblox'}
+2026-07-11 16:49:07,142 [INFO] jarvis.actions: Opening app (Start Menu match): roblox -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Roblox.lnk
+2026-07-11 16:49:07,443 [ERROR] jarvis.actions: Error executing action 'open_app'.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 190, in execute
+    result = handler(params)
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 221, in _do_open_app
+    os.startfile(shortcut)
+OSError: [WinError 1223] The operation was canceled by the user: 'C:\\Users\\240709\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Roblox.lnk'
+2026-07-11 16:49:13,258 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:49:15,821 [INFO] jarvis.wake_word: Wake word detected! (score=0.77)
+2026-07-11 16:49:15,952 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:49:18,936 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754358.wav
+2026-07-11 16:49:19,198 [INFO] jarvis.stt: Transcription: Open Roblox Player
+2026-07-11 16:49:19,385 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'roblox player'}, 'speak': 'Opening Roblox Player'}
+2026-07-11 16:49:20,282 [INFO] jarvis.actions: Opening app (Start Menu match): roblox player -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Roblox Player.lnk
+2026-07-11 16:49:24,626 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:49:35,435 [INFO] jarvis.wake_word: Wake word detected! (score=0.89)
+2026-07-11 16:49:35,714 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:49:37,853 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754377.wav
+2026-07-11 16:49:38,123 [INFO] jarvis.stt: Transcription: Spotify.
+2026-07-11 16:49:38,303 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'spotify'}, 'speak': 'Opening Spotify'}
+2026-07-11 16:49:42,270 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-11 16:49:49,571 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:50:03,037 [INFO] jarvis.wake_word: Wake word detected! (score=0.81)
+2026-07-11 16:50:03,493 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:50:05,443 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754405.wav
+2026-07-11 16:50:05,756 [INFO] jarvis.stt: Transcription: music.
+2026-07-11 16:50:05,985 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'groove music'}, 'speak': 'Opening Groove Music'}
+2026-07-11 16:50:08,086 [WARNING] jarvis.actions: No local match for 'groove music'; falling back to the web.
+2026-07-11 16:50:15,466 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:50:20,116 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-11 16:50:20,414 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:50:22,290 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754422.wav
+2026-07-11 16:50:22,551 [INFO] jarvis.stt: Transcription: music.
+2026-07-11 16:50:22,772 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'groove music'}, 'speak': 'Opening Groove Music'}
+2026-07-11 16:50:24,304 [WARNING] jarvis.actions: No local match for 'groove music'; falling back to the web.
+2026-07-11 16:50:31,964 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:51:17,451 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:51:22,251 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:51:22,295 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:51:22,298 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:51:22,656 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:51:22,656 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:51:47,784 [INFO] jarvis.wake_word: Wake word detected! (score=0.80)
+2026-07-11 16:51:47,933 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:52:01,601 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:52:04,471 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:52:04,512 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:52:04,515 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:52:04,871 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:52:04,873 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:52:10,084 [INFO] jarvis.wake_word: Wake word detected! (score=0.92)
+2026-07-11 16:52:10,236 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:52:14,163 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754534.wav
+2026-07-11 16:52:14,484 [INFO] jarvis.stt: Transcription: Open Downloads
+2026-07-11 16:52:15,747 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'file explorer'}, 'speak': 'Opening File Explorer in Downloads'}
+2026-07-11 16:52:15,749 [INFO] jarvis.actions: Opening app (common): file explorer (explorer.exe)
+2026-07-11 16:52:20,852 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:52:21,813 [INFO] jarvis.wake_word: Wake word detected! (score=0.86)
+2026-07-11 16:52:21,967 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:52:24,163 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754544.wav
+2026-07-11 16:52:24,431 [INFO] jarvis.stt: Transcription: Open camera.
+2026-07-11 16:52:24,593 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'camera'}, 'speak': 'Opening camera'}
+2026-07-11 16:52:26,255 [WARNING] jarvis.actions: No local match for 'camera'; falling back to the web.
+2026-07-11 16:52:33,187 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:52:43,136 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-11 16:52:43,323 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:53:02,403 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:53:05,143 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:53:05,177 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:53:05,179 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:53:05,470 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:53:05,471 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:53:09,476 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-11 16:53:09,625 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:53:14,196 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754594.wav
+2026-07-11 16:53:14,548 [INFO] jarvis.stt: Transcription: Open File Explorer
+2026-07-11 16:53:14,711 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'file explorer'}, 'speak': 'Opening File Explorer'}
+2026-07-11 16:53:14,713 [INFO] jarvis.actions: Opening app (common): file explorer (explorer.exe)
+2026-07-11 16:53:18,874 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:53:19,995 [INFO] jarvis.wake_word: Wake word detected! (score=0.60)
+2026-07-11 16:53:20,163 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:53:22,681 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754602.wav
+2026-07-11 16:53:22,928 [INFO] jarvis.stt: Transcription: Are you there?
+2026-07-11 16:53:23,085 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Yes, I'm here."}
+2026-07-11 16:53:26,457 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:53:27,574 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-11 16:53:27,736 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:53:30,062 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754610.wav
+2026-07-11 16:53:30,309 [INFO] jarvis.stt: Transcription: Open Discord.
+2026-07-11 16:53:30,467 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 16:53:31,407 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 16:53:38,460 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:53:39,745 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-11 16:53:39,950 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:53:42,724 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754622.wav
+2026-07-11 16:53:43,020 [INFO] jarvis.stt: Transcription: Open YouTube.
+2026-07-11 16:53:43,189 [INFO] jarvis.llm: LLM decision: {'action': 'open_website', 'params': {'url': 'youtube.com'}, 'speak': 'Opening YouTube'}
+2026-07-11 16:53:46,695 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:53:55,827 [INFO] jarvis.wake_word: Wake word detected! (score=0.72)
+2026-07-11 16:53:56,026 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:54:05,586 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754645.wav
+2026-07-11 16:54:06,321 [INFO] jarvis.stt: Transcription: Hey Jarvis End task
+2026-07-11 16:54:06,508 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'shutdown'}, 'speak': 'Shutting down the system'}
+2026-07-11 16:54:16,144 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:58:02,655 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:58:11,921 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:58:12,045 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:58:12,048 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:58:13,102 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:58:13,102 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:58:17,360 [INFO] jarvis.wake_word: Wake word detected! (score=0.91)
+2026-07-11 16:58:17,558 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:58:19,704 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754899.wav
+2026-07-11 16:58:19,980 [INFO] jarvis.stt: Transcription: in discord
+2026-07-11 16:58:20,225 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 16:58:21,680 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 16:58:28,762 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:58:38,186 [INFO] jarvis.wake_word: Wake word detected! (score=0.82)
+2026-07-11 16:58:38,502 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:58:42,495 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754922.wav
+2026-07-11 16:58:43,380 [INFO] jarvis.stt: Transcription: Spotify.
+2026-07-11 16:58:43,727 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'spotify'}, 'speak': 'Opening Spotify'}
+2026-07-11 16:58:49,138 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-11 16:58:56,717 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:59:06,089 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:59:09,012 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:59:09,058 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:59:09,060 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 16:59:09,455 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 16:59:09,457 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 16:59:13,632 [INFO] jarvis.wake_word: Wake word detected! (score=0.67)
+2026-07-11 16:59:13,785 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 16:59:16,237 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783754956.wav
+2026-07-11 16:59:46,414 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 16:59:59,731 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 16:59:59,950 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 16:59:59,956 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:00:01,588 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:00:01,591 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:00:05,533 [INFO] jarvis.wake_word: Wake word detected! (score=0.93)
+2026-07-11 17:00:06,086 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:00:09,698 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755009.wav
+2026-07-11 17:00:45,924 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 17:00:50,105 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 17:00:50,239 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 17:00:50,242 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:00:50,945 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:00:50,947 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:01:00,885 [INFO] jarvis.wake_word: Wake word detected! (score=0.53)
+2026-07-11 17:01:01,052 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:01:03,184 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755063.wav
+2026-07-11 17:01:55,438 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 17:01:58,259 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 17:01:58,395 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 17:01:58,397 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:01:59,204 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:01:59,205 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:02:03,860 [INFO] jarvis.wake_word: Wake word detected! (score=0.73)
+2026-07-11 17:02:04,029 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:02:07,123 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755127.wav
+2026-07-11 17:02:54,964 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 17:02:58,262 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 17:02:58,320 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 17:02:58,322 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:02:58,745 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:02:58,748 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:03:05,082 [INFO] jarvis.wake_word: Wake word detected! (score=0.83)
+2026-07-11 17:03:05,219 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:03:07,502 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755187.wav
+2026-07-11 17:06:25,993 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 17:06:34,079 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 17:06:34,266 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 17:06:34,278 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:06:35,285 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:06:35,287 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:06:40,225 [INFO] jarvis.wake_word: Wake word detected! (score=0.61)
+2026-07-11 17:06:40,442 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:06:43,086 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755403.wav
+2026-07-11 17:06:43,546 [INFO] jarvis.stt: Transcription: Fall Explorer.
+2026-07-11 17:06:43,730 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'file explorer'}, 'speak': 'Opening File Explorer'}
+2026-07-11 17:06:43,731 [INFO] jarvis.actions: Opening app (common): file explorer (explorer.exe)
+2026-07-11 17:06:47,853 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:06:48,809 [INFO] jarvis.wake_word: Wake word detected! (score=1.00)
+2026-07-11 17:06:49,093 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:06:51,470 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755411.wav
+2026-07-11 17:06:51,769 [INFO] jarvis.stt: Transcription: Open Google Chrome.
+2026-07-11 17:06:51,928 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'google chrome'}, 'speak': 'Opening Google Chrome'}
+2026-07-11 17:06:53,640 [INFO] jarvis.actions: Opening app (Start Menu match): google chrome -> C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Google Chrome.lnk
+2026-07-11 17:06:58,561 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:07:14,659 [INFO] jarvis.wake_word: Wake word detected! (score=0.72)
+2026-07-11 17:07:15,023 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:07:17,401 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755437.wav
+2026-07-11 17:07:17,666 [INFO] jarvis.stt: Transcription: on Spotify.
+2026-07-11 17:07:17,874 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'spotify'}, 'speak': 'Opening Spotify'}
+2026-07-11 17:07:18,719 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-11 17:07:25,614 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:07:27,530 [INFO] jarvis.wake_word: Wake word detected! (score=0.67)
+2026-07-11 17:07:27,732 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:07:30,242 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755450.wav
+2026-07-11 17:07:30,536 [INFO] jarvis.stt: Transcription: Open YouTube.
+2026-07-11 17:07:30,705 [INFO] jarvis.llm: LLM decision: {'action': 'open_website', 'params': {'url': 'youtube.com'}, 'speak': 'Opening YouTube'}
+2026-07-11 17:07:33,954 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:07:39,632 [INFO] jarvis.wake_word: Wake word detected! (score=0.92)
+2026-07-11 17:07:39,850 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:07:42,040 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755462.wav
+2026-07-11 17:07:42,501 [INFO] jarvis.stt: Transcription: in discord
+2026-07-11 17:07:42,676 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 17:07:44,218 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 17:07:52,186 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:07:55,383 [INFO] jarvis.wake_word: Wake word detected! (score=0.93)
+2026-07-11 17:07:55,513 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:07:57,833 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755477.wav
+2026-07-11 17:07:58,084 [INFO] jarvis.stt: Transcription: the weather today.
+2026-07-11 17:07:58,318 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'weather today'}, 'speak': 'Checking the weather for you.'}
+2026-07-11 17:08:11,955 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 461, in __stream
+    async with aiohttp.ClientSession(
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\client.py", line 1261, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=177eb05dd61946368afdc393d711e2e6&Sec-MS-GEC=5AFA2C10065153506D1E99871CF5B9A9ABFC4B8398DC669521B25F3B0CC9C003&Sec-MS-GEC-Version=1-143.0.3650.75'
+2026-07-11 17:08:12,056 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:08:22,772 [INFO] jarvis.wake_word: Wake word detected! (score=0.89)
+2026-07-11 17:08:22,905 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:08:26,313 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755506.wav
+2026-07-11 17:08:27,619 [INFO] jarvis.stt: Transcription: bring some news
+2026-07-11 17:08:27,924 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'latest news'}, 'speak': 'Getting the latest news for you'}
+2026-07-11 17:08:31,943 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:08:36,820 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-11 17:08:36,942 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:08:40,510 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755520.wav
+2026-07-11 17:08:40,772 [INFO] jarvis.stt: Transcription: What's the date today?
+2026-07-11 17:08:40,973 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Let me check the date for you.'}
+2026-07-11 17:08:44,596 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:08:49,231 [INFO] jarvis.wake_word: Wake word detected! (score=0.82)
+2026-07-11 17:08:49,361 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:08:51,423 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755531.wav
+2026-07-11 17:08:51,732 [INFO] jarvis.stt: Transcription: the time.
+2026-07-11 17:08:51,948 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'time'}, 'speak': 'The current time is'}
+2026-07-11 17:08:51,951 [INFO] jarvis.actions: Time: 5:08 PM
+2026-07-11 17:08:55,671 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:09:17,029 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-11 17:09:17,156 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:09:19,357 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783755559.wav
+2026-07-11 17:16:38,613 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 17:16:45,551 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 17:16:45,614 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 17:16:45,616 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:16:46,109 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:16:46,110 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:16:51,477 [INFO] jarvis.wake_word: Wake word detected! (score=0.74)
+2026-07-11 17:16:51,677 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:16:53,490 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756013.wav
+2026-07-11 17:21:07,857 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 17:21:19,067 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 17:21:19,174 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 17:21:19,187 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 17:21:20,067 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 17:21:20,104 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:21:26,313 [INFO] jarvis.wake_word: Wake word detected! (score=0.72)
+2026-07-11 17:21:26,491 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:21:30,678 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756290.wav
+2026-07-11 17:21:31,123 [INFO] jarvis.stt: Transcription: عیدہ
+2026-07-11 17:21:31,318 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'عید مُبارک'}
+2026-07-11 17:21:32,359 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 562, in __stream
+    raise NoAudioReceived(
+edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
+2026-07-11 17:21:32,427 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:21:35,222 [INFO] jarvis.wake_word: Wake word detected! (score=0.77)
+2026-07-11 17:21:35,390 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:21:37,583 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756297.wav
+2026-07-11 17:21:37,858 [INFO] jarvis.stt: Transcription: Are you there?
+2026-07-11 17:21:38,069 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Yes, I'm here."}
+2026-07-11 17:21:41,819 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:21:48,720 [INFO] jarvis.wake_word: Wake word detected! (score=0.83)
+2026-07-11 17:21:48,977 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:21:51,484 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756311.wav
+2026-07-11 17:21:51,761 [INFO] jarvis.stt: Transcription: in discord please
+2026-07-11 17:21:51,970 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 17:21:53,670 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 17:22:00,630 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:22:02,313 [INFO] jarvis.wake_word: Wake word detected! (score=0.91)
+2026-07-11 17:22:02,550 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:22:05,196 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756325.wav
+2026-07-11 17:22:05,464 [INFO] jarvis.stt: Transcription: Spotify please.
+2026-07-11 17:22:05,658 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'spotify'}, 'speak': 'Opening Spotify'}
+2026-07-11 17:22:06,556 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-11 17:22:13,955 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:22:16,198 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-11 17:22:16,538 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:22:19,194 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756339.wav
+2026-07-11 17:22:19,737 [INFO] jarvis.stt: Transcription: YouTube please
+2026-07-11 17:22:19,925 [INFO] jarvis.llm: LLM decision: {'action': 'open_website', 'params': {'url': 'youtube.com'}, 'speak': 'Opening YouTube'}
+2026-07-11 17:22:23,707 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:22:25,640 [INFO] jarvis.wake_word: Wake word detected! (score=0.92)
+2026-07-11 17:22:25,963 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:22:28,551 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756348.wav
+2026-07-11 17:22:28,790 [INFO] jarvis.stt: Transcription: Roblox please
+2026-07-11 17:22:28,976 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'roblox'}, 'speak': 'Opening Roblox'}
+2026-07-11 17:22:30,223 [INFO] jarvis.actions: Opening app (Start Menu match): roblox -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Roblox.lnk
+2026-07-11 17:22:30,460 [ERROR] jarvis.actions: Error executing action 'open_app'.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 190, in execute
+    result = handler(params)
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 221, in _do_open_app
+    os.startfile(shortcut)
+OSError: [WinError 1223] The operation was canceled by the user: 'C:\\Users\\240709\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Roblox.lnk'
+2026-07-11 17:22:36,211 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 17:22:37,253 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-11 17:22:37,405 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 17:22:40,627 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783756360.wav
+2026-07-11 19:17:01,916 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-11 19:17:07,065 [INFO] jarvis.main: Starting Jarvis...
+2026-07-11 19:17:07,118 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-11 19:17:07,124 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-11 19:17:07,583 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-11 19:17:07,586 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:17:12,473 [INFO] jarvis.wake_word: Wake word detected! (score=0.97)
+2026-07-11 19:17:12,650 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:17:15,365 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763235.wav
+2026-07-11 19:17:15,829 [INFO] jarvis.stt: Transcription: Are you there?
+2026-07-11 19:17:16,008 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Yes, I'm here and ready to help."}
+2026-07-11 19:17:20,580 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:17:28,430 [INFO] jarvis.wake_word: Wake word detected! (score=0.90)
+2026-07-11 19:17:28,619 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:17:31,026 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763251.wav
+2026-07-11 19:17:31,313 [INFO] jarvis.stt: Transcription: Roblox
+2026-07-11 19:17:31,485 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'roblox'}, 'speak': 'Opening Roblox'}
+2026-07-11 19:17:33,311 [INFO] jarvis.actions: Opening app (Start Menu match): roblox -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Roblox.lnk
+2026-07-11 19:17:33,518 [ERROR] jarvis.actions: Error executing action 'open_app'.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 190, in execute
+    result = handler(params)
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 221, in _do_open_app
+    os.startfile(shortcut)
+OSError: [WinError 1223] The operation was canceled by the user: 'C:\\Users\\240709\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Roblox.lnk'
+2026-07-11 19:17:39,151 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:17:40,598 [INFO] jarvis.wake_word: Wake word detected! (score=0.90)
+2026-07-11 19:17:40,769 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:17:43,506 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763263.wav
+2026-07-11 19:17:43,784 [INFO] jarvis.stt: Transcription: Roblox player
+2026-07-11 19:17:44,006 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'roblox'}, 'speak': 'Opening Roblox'}
+2026-07-11 19:17:44,958 [INFO] jarvis.actions: Opening app (Start Menu match): roblox -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Roblox.lnk
+2026-07-11 19:17:44,984 [ERROR] jarvis.actions: Error executing action 'open_app'.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 190, in execute
+    result = handler(params)
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 221, in _do_open_app
+    os.startfile(shortcut)
+OSError: [WinError 1223] The operation was canceled by the user: 'C:\\Users\\240709\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Roblox.lnk'
+2026-07-11 19:17:50,482 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:17:53,769 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-11 19:17:53,966 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:17:57,245 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763277.wav
+2026-07-11 19:17:57,525 [INFO] jarvis.stt: Transcription: Launch Roblox Player.
+2026-07-11 19:17:57,708 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'roblox player'}, 'speak': 'Opening Roblox Player'}
+2026-07-11 19:17:58,701 [INFO] jarvis.actions: Opening app (Start Menu match): roblox player -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Roblox Player.lnk
+2026-07-11 19:18:02,896 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:18:14,035 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-11 19:18:14,719 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:18:17,098 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763297.wav
+2026-07-11 19:18:17,397 [INFO] jarvis.stt: Transcription: YouTube
+2026-07-11 19:18:17,575 [INFO] jarvis.llm: LLM decision: {'action': 'open_website', 'params': {'url': 'youtube.com'}, 'speak': 'Opening YouTube'}
+2026-07-11 19:18:22,320 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:18:30,420 [INFO] jarvis.wake_word: Wake word detected! (score=0.71)
+2026-07-11 19:18:30,787 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:18:36,982 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763316.wav
+2026-07-11 19:18:37,296 [INFO] jarvis.stt: Transcription: Spotify.
+2026-07-11 19:18:37,472 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'spotify'}, 'speak': 'Opening Spotify'}
+2026-07-11 19:18:39,915 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-11 19:18:47,173 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:18:51,907 [INFO] jarvis.wake_word: Wake word detected! (score=0.94)
+2026-07-11 19:18:53,265 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:19:08,133 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763348.wav
+2026-07-11 19:19:08,597 [INFO] jarvis.stt: Transcription: Hey Jarvis, open discord.
+2026-07-11 19:19:08,754 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-11 19:19:09,996 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-11 19:19:18,036 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:19:58,866 [INFO] jarvis.wake_word: Wake word detected! (score=0.97)
+2026-07-11 19:19:59,738 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:20:06,096 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763406.wav
+2026-07-11 19:20:06,522 [INFO] jarvis.stt: Transcription: Terminate program.
+2026-07-11 19:20:07,170 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'shutdown'}, 'speak': 'Shutting down the system.'}
+2026-07-11 19:20:17,580 [INFO] jarvis.actions: System command 'shutdown' cancelled by user.
+2026-07-11 19:20:21,416 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:20:28,944 [INFO] jarvis.wake_word: Wake word detected! (score=0.90)
+2026-07-11 19:20:29,305 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:20:31,075 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763431.wav
+2026-07-11 19:20:31,409 [INFO] jarvis.stt: Transcription: Stop.
+2026-07-11 19:20:31,650 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'lock'}, 'speak': 'Stopping and locking the system'}
+2026-07-11 19:20:38,806 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-11 19:20:43,400 [INFO] jarvis.wake_word: Wake word detected! (score=0.88)
+2026-07-11 19:20:44,108 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-11 19:20:46,890 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783763446.wav
+2026-07-11 19:20:47,222 [INFO] jarvis.stt: Transcription: Clean Slate Protocol
+2026-07-11 19:20:47,820 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'shutdown'}, 'speak': 'Initiating Clean Slate Protocol, shutting down the system.'}
+2026-07-12 06:40:20,413 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 06:40:33,010 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 06:40:33,124 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 06:40:33,133 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 06:40:34,039 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 06:40:34,040 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 09:58:01,546 [INFO] jarvis.wake_word: Wake word detected! (score=0.63)
+2026-07-12 09:58:01,737 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 09:58:07,098 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816087.wav
+2026-07-12 09:58:07,489 [INFO] jarvis.stt: Transcription: Open Discord.
+2026-07-12 09:58:07,700 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-12 09:58:09,342 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-12 09:58:16,729 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:10:47,266 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 10:10:51,056 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 10:10:51,111 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 10:10:51,113 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 10:10:51,519 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 10:10:51,527 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:11:30,174 [INFO] jarvis.wake_word: Wake word detected! (score=0.90)
+2026-07-12 10:11:34,636 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:11:37,541 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816897.wav
+2026-07-12 10:11:37,997 [INFO] jarvis.stt: Transcription: sleep.
+2026-07-12 10:11:38,397 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'lock'}, 'speak': 'Sleep mode activated'}
+2026-07-12 10:11:42,392 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:11:53,242 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816913.wav
+2026-07-12 10:11:53,599 [INFO] jarvis.stt: Transcription: Move mouse to center.
+2026-07-12 10:11:53,878 [INFO] jarvis.llm: LLM decision: {'action': 'mouse_move', 'params': {'direction': 'center'}, 'speak': 'Mouse moved to center of the screen'}
+2026-07-12 10:11:58,507 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:12:05,391 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816925.wav
+2026-07-12 10:12:05,689 [INFO] jarvis.stt: Transcription: Press Ctrl Shift Escape.
+2026-07-12 10:12:05,895 [INFO] jarvis.llm: LLM decision: {'action': 'press_keys', 'params': {'keys': ['ctrl', 'shift', 'esc']}, 'speak': 'Pressing Ctrl Shift Escape'}
+2026-07-12 10:12:09,997 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:12:25,042 [INFO] jarvis.audio_recorder: Max recording time reached.
+2026-07-12 10:12:25,099 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816945.wav
+2026-07-12 10:12:25,443 [INFO] jarvis.stt: Transcription: How was your day Jarvis?
+2026-07-12 10:12:25,692 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm just a language model, I don't have days like humans do, but I'm here and ready to help you with anything you need."}
+2026-07-12 10:12:33,824 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:12:36,408 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816956.wav
+2026-07-12 10:12:36,678 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 10:12:36,896 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 10:12:39,921 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:12:42,134 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816962.wav
+2026-07-12 10:12:42,399 [INFO] jarvis.stt: Transcription: Bottle.
+2026-07-12 10:12:42,617 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm not sure what you mean by bottle, could you provide more context?"}
+2026-07-12 10:12:48,420 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:12:53,772 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816973.wav
+2026-07-12 10:12:54,099 [INFO] jarvis.stt: Transcription: Hype, the big bottle is smaller than the little bottle.
+2026-07-12 10:12:54,325 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "That doesn't make sense, the big bottle should be larger than the little bottle."}
+2026-07-12 10:13:00,410 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:02,633 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816982.wav
+2026-07-12 10:13:02,888 [INFO] jarvis.stt: Transcription: Thank you for watching!
+2026-07-12 10:13:03,113 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome, have a great day!"}
+2026-07-12 10:13:07,062 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:11,359 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783816991.wav
+2026-07-12 10:13:11,765 [INFO] jarvis.stt: Transcription: Type, Hi Jeff, how was your day?
+2026-07-12 10:13:12,012 [INFO] jarvis.llm: LLM decision: {'action': 'type_text', 'params': {'text': 'Hi Jeff, how was your day?'}, 'speak': "Typed 'Hi Jeff, how was your day?'"}
+2026-07-12 10:13:16,776 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:20,720 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817000.wav
+2026-07-12 10:13:21,122 [INFO] jarvis.stt: Transcription: Thank you for watching!
+2026-07-12 10:13:21,424 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome, have a great day!"}
+2026-07-12 10:13:25,715 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:29,403 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817009.wav
+2026-07-12 10:13:29,703 [INFO] jarvis.stt: Transcription: Hey, Jarvis.
+2026-07-12 10:13:29,912 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Hello, how can I assist you today?'}
+2026-07-12 10:13:34,241 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:37,053 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817017.wav
+2026-07-12 10:13:37,395 [INFO] jarvis.stt: Transcription: и не сечь.
+2026-07-12 10:13:37,593 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I didn't quite catch that. Could you please repeat?"}
+2026-07-12 10:13:43,430 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:46,807 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817026.wav
+2026-07-12 10:13:47,075 [INFO] jarvis.stt: Transcription: Спасибо, Енисейч.
+2026-07-12 10:13:47,269 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome"}
+2026-07-12 10:13:50,305 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:13:55,638 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817035.wav
+2026-07-12 10:13:55,953 [INFO] jarvis.stt: Transcription: What's my CPU usage?
+2026-07-12 10:13:56,213 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'cpu'}, 'speak': 'Checking your CPU usage'}
+2026-07-12 10:13:56,718 [INFO] jarvis.actions: CPU: 29.7%
+2026-07-12 10:14:01,664 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:14:05,016 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817045.wav
+2026-07-12 10:14:05,288 [INFO] jarvis.stt: Transcription: Thank you for watching.
+2026-07-12 10:14:05,497 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome, have a great day"}
+2026-07-12 10:14:09,471 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:14:14,095 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817054.wav
+2026-07-12 10:14:14,613 [INFO] jarvis.stt: Transcription: Thank you for watching.
+2026-07-12 10:14:15,273 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome, have a great day"}
+2026-07-12 10:14:19,212 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:14:20,977 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817060.wav
+2026-07-12 10:14:21,231 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 10:14:21,435 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 10:14:24,456 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:14:30,783 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817070.wav
+2026-07-12 10:14:31,096 [INFO] jarvis.stt: Transcription: Send an email to Jaden Fong.
+2026-07-12 10:14:31,453 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'Jaden Fong'}, 'speak': "What's the message for Jaden Fong?"}
+2026-07-12 10:14:35,773 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:14:40,015 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817080.wav
+2026-07-12 10:14:40,514 [INFO] jarvis.stt: Transcription: This was sent using Jarvis.
+2026-07-12 10:16:14,164 [WARNING] jarvis.outlook_mailer: Could not resolve Outlook contact 'Jaden Fong'.
+2026-07-12 10:16:22,906 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:16:22,907 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:16:49,632 [INFO] jarvis.wake_word: Wake word detected! (score=0.91)
+2026-07-12 10:16:53,782 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:17:00,320 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817220.wav
+2026-07-12 10:17:00,730 [INFO] jarvis.stt: Transcription: Send a message to Pikachu on Discord.
+2026-07-12 10:17:00,973 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Pikachu'}, 'speak': "What's the message for Pikachu?"}
+2026-07-12 10:17:05,210 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:17:10,229 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817230.wav
+2026-07-12 10:17:10,719 [INFO] jarvis.stt: Transcription: This was sent using my AI agent.
+2026-07-12 10:17:14,852 [INFO] jarvis.discord_automation: Attempted to send Discord message to 'Pikachu'.
+2026-07-12 10:17:21,300 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:17:21,300 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:19:05,627 [INFO] jarvis.wake_word: Wake word detected! (score=0.83)
+2026-07-12 10:19:10,114 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:19:15,698 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817355.wav
+2026-07-12 10:19:16,099 [INFO] jarvis.stt: Transcription: Send an email to jadenfong.
+2026-07-12 10:19:16,467 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'jadenfong'}, 'speak': 'Who is the email to, and what is the message?'}
+2026-07-12 10:19:20,946 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:19:27,367 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817367.wav
+2026-07-12 10:19:28,142 [INFO] jarvis.stt: Transcription: This was sent using AI agent Jarvis.
+2026-07-12 10:19:28,455 [WARNING] jarvis.outlook_mailer: Could not resolve Outlook contact 'jadenfong'.
+2026-07-12 10:19:37,579 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:19:37,579 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:19:53,343 [INFO] jarvis.wake_word: Wake word detected! (score=0.89)
+2026-07-12 10:19:57,645 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:20:08,346 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817408.wav
+2026-07-12 10:20:08,813 [INFO] jarvis.stt: Transcription: Hey Jarvis, send an email to julian.yang864 at schools.sa.edu.au
+2026-07-12 10:20:09,203 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'julian.yang864@schools.sa.edu.au'}, 'speak': "Email to Julian Yang, what's the message?"}
+2026-07-12 10:20:16,640 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:20:21,721 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817421.wav
+2026-07-12 10:20:22,177 [INFO] jarvis.stt: Transcription: this was sent using AI Jarvis
+2026-07-12 10:20:22,483 [INFO] jarvis.outlook_mailer: Email sent to julian.yang864@schools.sa.edu.au.
+2026-07-12 10:20:30,152 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:20:30,153 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:24:20,888 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 10:24:25,346 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 10:24:25,406 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 10:24:25,407 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 10:24:25,805 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 10:24:25,812 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:24:53,259 [INFO] jarvis.wake_word: Wake word detected! (score=0.79)
+2026-07-12 10:24:57,742 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:25:01,615 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817701.wav
+2026-07-12 10:25:02,207 [INFO] jarvis.stt: Transcription: Initiate coding mode.
+2026-07-12 10:25:07,587 [INFO] jarvis.actions: Opening app (Start Menu match): visual studio code -> C:\Users\240709\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Visual Studio Code.lnk
+2026-07-12 10:25:10,263 [INFO] jarvis.actions: Opening app (common): terminal (wt.exe)
+2026-07-12 10:25:15,026 [WARNING] jarvis.actions: No local match for 'spotify'; falling back to the web.
+2026-07-12 10:25:22,030 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:25:22,064 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:25:35,537 [INFO] jarvis.wake_word: Wake word detected! (score=0.80)
+2026-07-12 10:25:39,733 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:25:43,396 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817743.wav
+2026-07-12 10:25:43,776 [INFO] jarvis.stt: Transcription: Any shit, House Party Protocol?
+2026-07-12 10:25:43,990 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm not aware of any specific protocol by that name, could you provide more context?"}
+2026-07-12 10:25:51,116 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:25:55,487 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817755.wav
+2026-07-12 10:25:55,903 [INFO] jarvis.stt: Transcription: initiate the house body protocol
+2026-07-12 10:25:56,225 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'none'}, 'speak': "I'm not aware of a house body protocol. Could you provide more context or clarify what you mean?"}
+2026-07-12 10:25:56,227 [WARNING] jarvis.actions: Unrecognized system command 'none'.
+2026-07-12 10:26:05,120 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:26:09,298 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817769.wav
+2026-07-12 10:26:09,760 [INFO] jarvis.stt: Transcription: Activate the House Party Protocol.
+2026-07-12 10:26:10,195 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'party mode'}, 'speak': "House Party Protocol activated, let's get this party started"}
+2026-07-12 10:26:10,197 [WARNING] jarvis.actions: Unrecognized system command 'party mode'.
+2026-07-12 10:26:15,985 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:26:21,247 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817781.wav
+2026-07-12 10:26:21,549 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 10:26:21,775 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 10:26:24,726 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:26:32,679 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817792.wav
+2026-07-12 10:26:33,324 [INFO] jarvis.stt: Transcription: Tchau.
+2026-07-12 10:26:33,554 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Tchau, até logo.'}
+2026-07-12 10:26:37,395 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:26:47,848 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817807.wav
+2026-07-12 10:26:48,374 [INFO] jarvis.stt: Transcription: Hey Jarvis, turn the volume up.
+2026-07-12 10:26:48,835 [INFO] jarvis.llm: LLM decision: {'action': 'volume_up', 'params': {}, 'speak': 'Volume turned up'}
+2026-07-12 10:26:48,862 [ERROR] jarvis.actions: Error executing action 'volume_up'.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 190, in execute
+    result = handler(params)
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 269, in _do_volume_up
+    vol = self._get_volume_interface()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 174, in _get_volume_interface
+    interface = devices.Activate(
+AttributeError: 'AudioDevice' object has no attribute 'Activate'
+2026-07-12 10:26:54,696 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:27:07,580 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783817827.wav
+2026-07-12 10:27:07,997 [INFO] jarvis.stt: Transcription: Thank you for watching.
+2026-07-12 10:27:08,245 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome, have a great day"}
+2026-07-12 10:29:50,160 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 10:29:54,861 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 10:29:54,915 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 10:29:54,919 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 10:29:55,292 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 10:29:55,297 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:30:32,742 [INFO] jarvis.wake_word: Wake word detected! (score=0.71)
+2026-07-12 10:30:37,329 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:30:42,022 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818042.wav
+2026-07-12 10:30:42,328 [INFO] jarvis.stt: Transcription: Call Julian on Discord.
+2026-07-12 10:30:42,983 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Julian'}, 'speak': 'What would you like to say to Julian?'}
+2026-07-12 10:30:47,201 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:30:50,823 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818050.wav
+2026-07-12 10:30:51,315 [INFO] jarvis.stt: Transcription: Call me now, please.
+2026-07-12 10:30:55,152 [INFO] jarvis.discord_automation: Attempted to send Discord message to 'Julian'.
+2026-07-12 10:31:02,046 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:31:02,046 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:32:49,465 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 10:32:52,223 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 10:32:52,270 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 10:32:52,273 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 10:32:52,638 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 10:32:52,640 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:33:01,365 [INFO] jarvis.wake_word: Wake word detected! (score=0.52)
+2026-07-12 10:33:05,727 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:33:11,761 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818191.wav
+2026-07-12 10:33:12,148 [INFO] jarvis.stt: Transcription: Send a message to Julian on Discord.
+2026-07-12 10:33:12,344 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Julian'}, 'speak': 'What would you like to say to Julian?'}
+2026-07-12 10:33:16,451 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:33:20,455 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818200.wav
+2026-07-12 10:33:20,983 [INFO] jarvis.stt: Transcription: Hey, Julian. How's your day?
+2026-07-12 10:33:24,995 [INFO] jarvis.discord_automation: Attempted to send Discord message to 'Julian'.
+2026-07-12 10:33:31,533 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:33:31,533 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:33:35,854 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-12 10:33:40,116 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:33:43,774 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818223.wav
+2026-07-12 10:33:44,302 [INFO] jarvis.stt: Transcription: Initiate coding mode.
+2026-07-12 10:33:49,606 [INFO] jarvis.actions: Opening app (common): terminal (wt.exe)
+2026-07-12 10:33:56,889 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:33:56,938 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:34:03,842 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-12 10:34:09,052 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:34:14,316 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818254.wav
+2026-07-12 10:34:14,902 [INFO] jarvis.stt: Transcription: Initiate movie mode.
+2026-07-12 10:34:20,544 [INFO] jarvis.actions: Closing app: discord.exe
+2026-07-12 10:34:22,459 [WARNING] screen_brightness_control.windows: exception parsing edid str for DISPLAY\BOE0848\5&2ecb5a21&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+2026-07-12 10:34:29,563 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:34:29,571 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:35:03,255 [INFO] jarvis.wake_word: Wake word detected! (score=0.90)
+2026-07-12 10:35:07,460 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:35:13,307 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818313.wav
+2026-07-12 10:35:13,704 [INFO] jarvis.stt: Transcription: bring mouse to middle of screen
+2026-07-12 10:35:13,939 [INFO] jarvis.llm: LLM decision: {'action': 'mouse_move', 'params': {'direction': 'center'}, 'speak': 'Mouse moved to the center of the screen'}
+2026-07-12 10:35:18,997 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:35:24,137 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818324.wav
+2026-07-12 10:35:24,494 [INFO] jarvis.stt: Transcription: Kek, kek, kak, kak.
+2026-07-12 10:35:25,032 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I didn't quite catch that. Could you please repeat?"}
+2026-07-12 10:35:30,968 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:35:34,306 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818334.wav
+2026-07-12 10:35:35,023 [INFO] jarvis.stt: Transcription: And you know how I have issues sleeping right?
+2026-07-12 10:35:35,250 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Yes, you've mentioned having trouble sleeping. Would you like some help with relaxation techniques or white noise?"}
+2026-07-12 10:35:44,132 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:35:50,493 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818350.wav
+2026-07-12 10:35:51,129 [INFO] jarvis.stt: Transcription: Nah, I'm good Jarvis. Initiate the goodnight protocol.
+2026-07-12 10:35:56,121 [INFO] jarvis.actions: Closing app: steam.exe
+2026-07-12 10:35:58,680 [INFO] jarvis.actions: Closing app: discord.exe
+2026-07-12 10:36:06,024 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:36:06,025 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:36:15,621 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-12 10:36:19,870 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:36:24,004 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818383.wav
+2026-07-12 10:36:24,325 [INFO] jarvis.stt: Transcription: Type, hello, my name is Jeff.
+2026-07-12 10:36:24,702 [INFO] jarvis.llm: LLM decision: {'action': 'type_text', 'params': {'text': 'hello, my name is Jeff.'}, 'speak': 'Typing your text.'}
+2026-07-12 10:36:24,704 [ERROR] jarvis.actions: Error executing action 'type_text'.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 190, in execute
+    result = handler(params)
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\actions.py", line 309, in _do_type_text
+    pyautogui.typewrite(text, interval=0.02)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\pyautogui\__init__.py", line 593, in wrapper
+    failSafeCheck()
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\pyautogui\__init__.py", line 1734, in failSafeCheck
+    raise FailSafeException(
+pyautogui.FailSafeException: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2026-07-12 10:36:30,591 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:36:33,377 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818393.wav
+2026-07-12 10:36:33,806 [INFO] jarvis.stt: Transcription: But yeah, that's all I've got so far.
+2026-07-12 10:36:38,645 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:36:38,646 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:37:01,935 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-12 10:37:06,077 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:37:14,990 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818434.wav
+2026-07-12 10:37:15,410 [INFO] jarvis.stt: Transcription: Send an email to julian.yang841 at outlook at schools.sa.edu.au.
+2026-07-12 10:37:15,803 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'julian.yang841@outlook.sacedu.au'}, 'speak': 'Who is the email to? The email is to julian.yang841 at outlook dot schools dot sa dot edu dot au. What is the message?'}
+2026-07-12 10:37:22,581 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:37:27,637 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818447.wav
+2026-07-12 10:37:28,021 [INFO] jarvis.stt: Transcription: Hey Julian, how's your day?
+2026-07-12 10:37:28,399 [INFO] jarvis.outlook_mailer: Email sent to julian.yang841@outlook.sacedu.au.
+2026-07-12 10:37:35,017 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:37:35,018 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:37:39,182 [INFO] jarvis.wake_word: Wake word detected! (score=0.74)
+2026-07-12 10:37:43,223 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:37:51,365 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818471.wav
+2026-07-12 10:37:51,753 [INFO] jarvis.stt: Transcription: send an email to julian.yang841 at schools.sa.edu.au.
+2026-07-12 10:37:52,054 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'julian.yang841@schools.sa.edu.au'}, 'speak': "Email to Julian Yang, what's the message?"}
+2026-07-12 10:37:59,114 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:38:03,866 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818483.wav
+2026-07-12 10:38:04,464 [INFO] jarvis.stt: Transcription: Hey man, how's your day going?
+2026-07-12 10:38:04,596 [INFO] jarvis.outlook_mailer: Email sent to julian.yang841@schools.sa.edu.au.
+2026-07-12 10:38:11,754 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:38:11,754 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:45:36,326 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 10:45:39,792 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 10:45:39,848 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 10:45:39,850 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 10:45:40,730 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 10:45:40,732 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:45:50,430 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-12 10:45:54,711 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:46:00,394 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783818960.wav
+2026-07-12 10:46:00,849 [INFO] jarvis.stt: Transcription: Please initiate movie mode.
+2026-07-12 10:46:05,727 [INFO] jarvis.actions: Closing app: discord.exe
+2026-07-12 10:46:07,471 [WARNING] screen_brightness_control.windows: exception parsing edid str for DISPLAY\BOE0848\5&2ecb5a21&0&UID256_0 - EDIDParseError: parsed EDID returned invalid display name
+2026-07-12 10:46:14,284 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:46:14,285 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:46:42,496 [INFO] jarvis.wake_word: Wake word detected! (score=0.85)
+2026-07-12 10:46:46,636 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:46:51,275 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819011.wav
+2026-07-12 10:46:51,601 [INFO] jarvis.stt: Transcription: Send a message to Julian on Discord.
+2026-07-12 10:46:51,920 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Julian'}, 'speak': 'What would you like to say to Julian?'}
+2026-07-12 10:46:56,302 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:47:01,341 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819021.wav
+2026-07-12 10:47:02,009 [INFO] jarvis.stt: Transcription: Hey Julian, how are you going today?
+2026-07-12 10:47:02,012 [INFO] jarvis.discord_automation: Discord not running; attempting to launch it.
+2026-07-12 10:47:09,947 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:47:09,947 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:47:43,305 [INFO] jarvis.wake_word: Wake word detected! (score=0.85)
+2026-07-12 10:47:47,206 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:47:52,429 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819072.wav
+2026-07-12 10:47:52,719 [INFO] jarvis.stt: Transcription: Please send a message to Julian on Discord.
+2026-07-12 10:47:52,961 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Julian'}, 'speak': "What's the message for Julian?"}
+2026-07-12 10:47:57,111 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:48:02,386 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819082.wav
+2026-07-12 10:48:02,691 [INFO] jarvis.stt: Transcription: Hey, how's your day?
+2026-07-12 10:48:02,694 [INFO] jarvis.discord_automation: Discord not running; attempting to launch it.
+2026-07-12 10:48:10,350 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:48:10,351 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:48:13,146 [INFO] jarvis.wake_word: Wake word detected! (score=0.53)
+2026-07-12 10:48:17,157 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:48:20,886 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819100.wav
+2026-07-12 10:48:21,371 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 10:48:21,670 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 10:48:24,834 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:49:52,577 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 10:49:54,862 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 10:49:55,009 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 10:49:55,010 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 10:49:55,649 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 10:49:55,649 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:50:00,784 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-12 10:50:04,818 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:50:07,323 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819207.wav
+2026-07-12 10:50:07,681 [INFO] jarvis.stt: Transcription: How's your day?
+2026-07-12 10:50:07,949 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm doing well, thanks for asking."}
+2026-07-12 10:50:12,123 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:50:15,465 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819215.wav
+2026-07-12 10:50:15,883 [INFO] jarvis.stt: Transcription: Hey Jarvis.
+2026-07-12 10:50:16,097 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Hello, how can I assist you today?'}
+2026-07-12 10:50:20,781 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:50:26,082 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819226.wav
+2026-07-12 10:50:26,506 [INFO] jarvis.stt: Transcription: Please send a message to Julian on Discord.
+2026-07-12 10:50:26,731 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Julian'}, 'speak': 'What would you like to say to Julian?'}
+2026-07-12 10:50:30,792 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:50:34,774 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819234.wav
+2026-07-12 10:50:35,328 [INFO] jarvis.stt: Transcription: Hey Julian, it's your birthday tomorrow.
+2026-07-12 10:50:35,331 [INFO] jarvis.discord_automation: Discord not running; attempting to launch it.
+2026-07-12 10:50:43,049 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:50:43,049 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:50:49,925 [INFO] jarvis.wake_word: Wake word detected! (score=0.98)
+2026-07-12 10:50:53,913 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:50:58,660 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819258.wav
+2026-07-12 10:50:59,123 [INFO] jarvis.stt: Transcription: Can you explain how theoretical physics works?
+2026-07-12 10:50:59,498 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Theoretical physics uses mathematical models to describe and predict the behavior of physical systems, often relying on simplifications and idealizations to make complex problems more tractable. It involves developing and testing hypotheses, and refining theories based on experimental evidence and mathematical consistency.'}
+2026-07-12 10:51:20,586 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:51:20,586 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:51:22,900 [INFO] jarvis.wake_word: Wake word detected! (score=0.54)
+2026-07-12 10:51:26,861 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:51:32,926 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819292.wav
+2026-07-12 10:51:33,226 [INFO] jarvis.stt: Transcription: can I apply theoretical physics to my day to day life if that is even possible?
+2026-07-12 10:51:33,508 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Yes, you can apply theoretical physics to your day-to-day life by thinking creatively about complex systems, optimizing processes, and considering the underlying principles of the universe.'}
+2026-07-12 10:51:45,971 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:51:45,972 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:52:08,422 [INFO] jarvis.wake_word: Wake word detected! (score=0.76)
+2026-07-12 10:52:12,651 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:52:17,105 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819337.wav
+2026-07-12 10:52:17,689 [INFO] jarvis.stt: Transcription: Can you share the goodnight protocol please?
+2026-07-12 10:52:22,474 [INFO] jarvis.actions: Closing app: steam.exe
+2026-07-12 10:52:24,863 [INFO] jarvis.actions: Closing app: discord.exe
+2026-07-12 10:52:32,058 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:52:32,058 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:53:24,763 [INFO] jarvis.wake_word: Wake word detected! (score=0.92)
+2026-07-12 10:53:29,280 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:53:35,912 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819415.wav
+2026-07-12 10:53:36,309 [INFO] jarvis.stt: Transcription: Can you tell me who Dr. Stephen Ko is at All Care Medical Centre?
+2026-07-12 10:53:36,734 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'Dr. Stephen Ko All Care Medical Centre'}, 'speak': 'Searching for Dr. Stephen Ko at All Care Medical Centre.'}
+2026-07-12 10:53:42,425 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:53:47,811 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819427.wav
+2026-07-12 10:53:48,247 [INFO] jarvis.stt: Transcription: Hey Jarvis, who is Dr. Stephen Coe?
+2026-07-12 10:53:48,549 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I couldn't find any information on a person named Dr. Stephen Coe. Could you provide more context or details about who he is or what he is known for?"}
+2026-07-12 10:54:00,209 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:54:07,670 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819447.wav
+2026-07-12 10:54:08,536 [INFO] jarvis.stt: Transcription: Dr. Stephen Coe is a general physician at AllCare Medical Center.
+2026-07-12 10:54:08,748 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'I have taken note of that information.'}
+2026-07-12 10:54:13,036 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:54:22,802 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819462.wav
+2026-07-12 10:54:23,222 [INFO] jarvis.stt: Transcription: Hey Jarvis, explain the field of General Physicians.
+2026-07-12 10:54:23,666 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'General Physicians, also known as Family Medicine Physicians, are medical doctors who provide primary and comprehensive care to patients of all ages. They diagnose and treat a wide range of medical conditions, from common illnesses like colds and flu to chronic diseases like diabetes and hypertension. General Physicians often serve as the first point of contact for patients and play a crucial role in preventive care, health education, and coordinating care with specialists when needed.'}
+2026-07-12 10:54:53,092 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:54:53,092 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:54:56,256 [INFO] jarvis.wake_word: Wake word detected! (score=0.81)
+2026-07-12 10:55:00,279 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:55:05,873 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819505.wav
+2026-07-12 10:55:06,459 [INFO] jarvis.stt: Transcription: Can you bring up all we have on Nanyang Cafe?
+2026-07-12 10:55:06,744 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'Nanyang Cafe'}, 'speak': 'Searching for Nanyang Cafe'}
+2026-07-12 10:55:10,796 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:55:16,952 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819516.wav
+2026-07-12 10:55:17,424 [INFO] jarvis.stt: Transcription: What is Nanyang Cafe as a Malaysian restaurant?
+2026-07-12 10:55:17,951 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Nanyang Cafe is a Malaysian restaurant that serves a variety of traditional dishes, often with a modern twist. The term 'Nanyang' refers to the southern region of China, but in the context of Malaysian cuisine, it typically denotes a style of cooking that blends Chinese, Malay, and other Southeast Asian flavors. Nanyang Cafe likely offers popular Malaysian dishes such as char kway teow, Hainanese chicken rice, and laksa, among others."}
+2026-07-12 10:55:45,142 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:55:45,143 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:55:48,721 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-12 10:55:53,053 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:55:56,668 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819556.wav
+2026-07-12 10:55:57,102 [INFO] jarvis.stt: Transcription: Go to sleep.
+2026-07-12 10:56:00,416 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:56:00,416 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:56:03,451 [INFO] jarvis.wake_word: Wake word detected! (score=0.95)
+2026-07-12 10:56:07,427 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:56:11,052 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819571.wav
+2026-07-12 10:56:11,446 [INFO] jarvis.stt: Transcription: Good night.
+2026-07-12 10:56:11,675 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Good night.'}
+2026-07-12 10:56:14,589 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:56:18,504 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819578.wav
+2026-07-12 10:56:19,103 [INFO] jarvis.stt: Transcription: Hey Jarvis, I have to vet Goodnight Protocol.
+2026-07-12 10:56:23,752 [INFO] jarvis.actions: Closing app: steam.exe
+2026-07-12 10:56:26,111 [INFO] jarvis.actions: Closing app: discord.exe
+2026-07-12 10:56:33,222 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:56:33,222 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:57:16,019 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-12 10:57:20,219 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:57:26,096 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819646.wav
+2026-07-12 10:57:26,724 [INFO] jarvis.stt: Transcription: Turn off my computer.
+2026-07-12 10:57:26,920 [INFO] jarvis.llm: LLM decision: {'action': 'system_command', 'params': {'command': 'shutdown'}, 'speak': 'Shutting down your computer.'}
+2026-07-12 10:57:41,347 [INFO] jarvis.actions: System command 'shutdown' cancelled by user.
+2026-07-12 10:57:45,104 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 10:57:45,104 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 10:57:56,834 [INFO] jarvis.wake_word: Wake word detected! (score=0.91)
+2026-07-12 10:58:00,859 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:58:06,022 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819685.wav
+2026-07-12 10:58:06,307 [INFO] jarvis.stt: Transcription: Turn off ambient music.
+2026-07-12 10:58:06,529 [INFO] jarvis.llm: LLM decision: {'action': 'close_app', 'params': {'app': 'ambient music'}, 'speak': 'Ambient music stopped'}
+2026-07-12 10:58:07,289 [INFO] jarvis.actions: Closing app: ambient music.exe
+2026-07-12 10:58:11,023 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:58:13,468 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819693.wav
+2026-07-12 10:58:13,747 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 10:58:13,940 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 10:58:16,893 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 10:58:19,706 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783819699.wav
+2026-07-12 10:58:20,089 [INFO] jarvis.stt: Transcription: Продолжение следует...
+2026-07-12 10:58:20,421 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Продолжение следует...'}
+2026-07-12 10:58:21,729 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 562, in __stream
+    raise NoAudioReceived(
+edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
+2026-07-12 10:58:21,877 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:05:33,029 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 18:05:41,851 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 18:05:41,976 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 18:05:41,980 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 18:05:42,415 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 18:05:42,416 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 18:05:56,509 [INFO] jarvis.wake_word: Wake word detected! (score=0.89)
+2026-07-12 18:06:00,796 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:06:06,089 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845366.wav
+2026-07-12 18:06:06,391 [INFO] jarvis.stt: Transcription: Open Discord.
+2026-07-12 18:06:06,568 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'discord'}, 'speak': 'Opening Discord'}
+2026-07-12 18:06:08,271 [WARNING] jarvis.actions: No local match for 'discord'; falling back to the web.
+2026-07-12 18:06:14,907 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:06:29,954 [INFO] jarvis.audio_recorder: Max recording time reached.
+2026-07-12 18:06:29,968 [INFO] jarvis.audio_recorder: No speech detected.
+2026-07-12 18:06:29,969 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 18:06:29,969 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 18:06:38,049 [INFO] jarvis.wake_word: Wake word detected! (score=0.79)
+2026-07-12 18:06:41,986 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:06:46,549 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845406.wav
+2026-07-12 18:06:46,896 [INFO] jarvis.stt: Transcription: Who called me from zero zero zero?
+2026-07-12 18:06:47,145 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': '"000"'}, 'speak': 'Searching for information on the caller from 000'}
+2026-07-12 18:06:53,010 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:06:59,524 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845419.wav
+2026-07-12 18:06:59,848 [INFO] jarvis.stt: Transcription: Who called me from zero to zero?
+2026-07-12 18:07:00,094 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': '"000-000-0000"'}, 'speak': 'Searching for information on the caller'}
+2026-07-12 18:07:04,858 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:07:10,320 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845430.wav
+2026-07-12 18:07:10,602 [INFO] jarvis.stt: Transcription: Kansai International Airport
+2026-07-12 18:07:10,806 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'Kansai International Airport'}, 'speak': 'Searching for Kansai International Airport'}
+2026-07-12 18:07:15,568 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:07:30,615 [INFO] jarvis.audio_recorder: Max recording time reached.
+2026-07-12 18:07:30,662 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845450.wav
+2026-07-12 18:07:31,012 [INFO] jarvis.stt: Transcription: Hey Jarvis, can we open a file?
+2026-07-12 18:07:31,220 [INFO] jarvis.llm: LLM decision: {'action': 'open_person_file', 'params': {'name': 'file'}, 'speak': 'Which file would you like to open?'}
+2026-07-12 18:07:37,038 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:07:41,541 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845461.wav
+2026-07-12 18:07:41,815 [INFO] jarvis.stt: Transcription: No.
+2026-07-12 18:07:45,775 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 18:07:45,775 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 18:07:47,620 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-12 18:07:51,565 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:07:56,685 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845476.wav
+2026-07-12 18:07:56,989 [INFO] jarvis.stt: Transcription: Can we open a file on Julian Yang?
+2026-07-12 18:07:57,210 [INFO] jarvis.llm: LLM decision: {'action': 'open_person_file', 'params': {'name': 'Julian Yang'}, 'speak': "Opening Julian Yang's file"}
+2026-07-12 18:08:03,409 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:08:06,858 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845486.wav
+2026-07-12 18:08:07,128 [INFO] jarvis.stt: Transcription: Yes.
+2026-07-12 18:08:07,168 [INFO] jarvis.people: Created person file for 'Julian Yang' at C:\Users\240709\JarvisData\people\julian_yang.txt
+2026-07-12 18:08:12,578 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 18:08:12,582 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 18:13:29,979 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 18:13:33,849 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 18:13:33,903 [INFO] jarvis.ambient: Ambient track looping from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Tony Stark's Workshop  Iron Man Music (One Hour).mp3 (volume=0.25).
+2026-07-12 18:13:33,905 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 18:13:34,303 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 18:13:34,304 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 18:13:43,911 [INFO] jarvis.wake_word: Wake word detected! (score=0.88)
+2026-07-12 18:13:48,214 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:13:53,305 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845833.wav
+2026-07-12 18:13:53,672 [INFO] jarvis.stt: Transcription: can we open the file on Julian Yang
+2026-07-12 18:13:53,980 [INFO] jarvis.llm: LLM decision: {'action': 'open_person_file', 'params': {'name': 'Julian Yang'}, 'speak': "Opening Julian Yang's file"}
+2026-07-12 18:13:58,231 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:14:04,521 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845844.wav
+2026-07-12 18:14:04,874 [INFO] jarvis.stt: Transcription: Can you read the file on Julian Yang?
+2026-07-12 18:14:05,082 [INFO] jarvis.llm: LLM decision: {'action': 'open_person_file', 'params': {'name': 'Julian Yang'}, 'speak': "Opening Julian Yang's file"}
+2026-07-12 18:14:09,145 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 18:14:12,750 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783845852.wav
+2026-07-12 18:14:13,245 [INFO] jarvis.stt: Transcription: Продолжение следует...
+2026-07-12 18:14:13,442 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Продолжение следует...'}
+2026-07-12 18:14:14,358 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 562, in __stream
+    raise NoAudioReceived(
+edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
+2026-07-12 18:14:14,518 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:06:03,911 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 22:06:14,852 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 22:06:14,959 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-12 22:21:04,972 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 22:21:09,861 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 22:21:09,959 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-12 22:21:48,751 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 22:21:49,274 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 22:21:49,276 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:21:49,962 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-12 22:22:07,443 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-12 22:22:12,064 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:22:17,411 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860737.wav
+2026-07-12 22:22:17,749 [INFO] jarvis.stt: Transcription: Send a message to Julian on Discord, please.
+2026-07-12 22:22:18,389 [INFO] jarvis.llm: LLM decision: {'action': 'send_discord_message', 'params': {'contact': 'Julian'}, 'speak': 'What would you like to say to Julian?'}
+2026-07-12 22:22:22,354 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:22:26,941 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860746.wav
+2026-07-12 22:22:27,273 [INFO] jarvis.stt: Transcription: Hey Julian, I'm just testing if this works.
+2026-07-12 22:22:31,681 [INFO] jarvis.discord_automation: Attempted to send Discord message to 'Julian'.
+2026-07-12 22:22:38,273 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 22:22:38,273 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:22:47,231 [INFO] jarvis.wake_word: Wake word detected! (score=0.77)
+2026-07-12 22:22:51,470 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:22:55,260 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860775.wav
+2026-07-12 22:22:55,556 [INFO] jarvis.stt: Transcription: Open Valorant.
+2026-07-12 22:22:55,761 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'valorant'}, 'speak': 'Opening Valorant'}
+2026-07-12 22:22:58,105 [INFO] jarvis.actions: Opening app (Start Menu match): valorant -> C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Riot Games\VALORANT.lnk
+2026-07-12 22:23:01,631 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:23:06,919 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860786.wav
+2026-07-12 22:23:07,207 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 22:23:07,419 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 22:23:10,410 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:23:15,471 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860795.wav
+2026-07-12 22:23:15,777 [INFO] jarvis.stt: Transcription: Are you there?
+2026-07-12 22:23:19,723 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:23:27,163 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860807.wav
+2026-07-12 22:23:27,492 [INFO] jarvis.stt: Transcription: Dazu.
+2026-07-12 22:23:27,771 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I didn't quite catch that, could you please repeat?"}
+2026-07-12 22:23:32,620 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:23:40,472 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860820.wav
+2026-07-12 22:23:40,816 [INFO] jarvis.stt: Transcription: That's all.
+2026-07-12 22:23:44,162 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 22:23:44,163 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:23:59,686 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-12 22:24:03,816 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:24:13,694 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860853.wav
+2026-07-12 22:24:14,275 [INFO] jarvis.stt: Transcription: send an email to drjimmylam at wisely.com
+2026-07-12 22:24:14,544 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'drjimmylam@wisely.com'}, 'speak': 'Who is the email to drjimmylam at wisely.com for and what is the message?'}
+2026-07-12 22:24:21,536 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 22:24:24,840 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 22:24:24,904 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-12 22:25:03,070 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 22:25:03,480 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 22:25:03,486 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:25:04,909 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-12 22:25:07,498 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-12 22:25:11,607 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:25:17,960 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860917.wav
+2026-07-12 22:25:19,467 [INFO] jarvis.stt: Transcription: Send an email to drjimmylamme at me.com.
+2026-07-12 22:25:20,110 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'drjimmylamme@me.com'}, 'speak': 'Who is the email to drjimmylamme at me.com for and what is the message?'}
+2026-07-12 22:25:25,886 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:25:32,666 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860932.wav
+2026-07-12 22:25:32,998 [INFO] jarvis.stt: Transcription: Nothing.
+2026-07-12 22:25:38,217 [INFO] jarvis.outlook_mailer: Email sent to drjimmylamme@me.com.
+2026-07-12 22:25:43,324 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 22:25:43,324 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:25:46,524 [INFO] jarvis.wake_word: Wake word detected! (score=0.86)
+2026-07-12 22:25:50,746 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:25:55,815 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860955.wav
+2026-07-12 22:25:56,113 [INFO] jarvis.stt: Transcription: Send an email.
+2026-07-12 22:25:56,339 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {}, 'speak': 'Who would you like to email?'}
+2026-07-12 22:26:00,081 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:26:09,578 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860969.wav
+2026-07-12 22:26:09,943 [INFO] jarvis.stt: Transcription: D-R-J-I-M-M-Y-L-A-M at me.com.
+2026-07-12 22:26:16,076 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:26:27,491 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783860987.wav
+2026-07-12 22:26:27,875 [INFO] jarvis.stt: Transcription: I'm just testing if my email verification system works.
+2026-07-12 22:26:30,309 [WARNING] jarvis.outlook_mailer: Could not resolve Outlook contact 'D-R-J-I-M-M-Y-L-A-M at me.com.'.
+2026-07-12 22:26:42,085 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 22:26:42,086 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:26:44,084 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-12 22:26:48,235 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:26:54,781 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861014.wav
+2026-07-12 22:26:55,109 [INFO] jarvis.stt: Transcription: Send an email to drjimmylam at me.com.
+2026-07-12 22:26:55,382 [INFO] jarvis.llm: LLM decision: {'action': 'send_email', 'params': {'to': 'drjimmylam@me.com'}, 'speak': "Email to Dr. Jimmy Lam, what's the message?"}
+2026-07-12 22:27:00,615 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:27:12,184 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861032.wav
+2026-07-12 22:27:12,546 [INFO] jarvis.stt: Transcription: I am sending this email through Javas. Tell me if it works.
+2026-07-12 22:27:15,117 [INFO] jarvis.outlook_mailer: Email sent to drjimmylam@me.com.
+2026-07-12 22:27:20,559 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 22:27:20,560 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:27:28,638 [INFO] jarvis.wake_word: Wake word detected! (score=0.94)
+2026-07-12 22:27:32,856 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:27:40,200 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861060.wav
+2026-07-12 22:27:40,541 [INFO] jarvis.stt: Transcription: Stop listening
+2026-07-12 22:27:43,964 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-12 22:27:43,965 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-12 22:29:11,489 [INFO] jarvis.wake_word: Wake word detected! (score=0.74)
+2026-07-12 22:29:15,707 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:29:23,925 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861163.wav
+2026-07-12 22:29:24,279 [INFO] jarvis.stt: Transcription: Clues file explorer.
+2026-07-12 22:29:24,629 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'file explorer'}, 'speak': 'Opening File Explorer.'}
+2026-07-12 22:29:24,631 [INFO] jarvis.actions: Opening app (common): file explorer (explorer.exe)
+2026-07-12 22:29:28,772 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:29:31,365 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861171.wav
+2026-07-12 22:29:31,931 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 22:29:32,133 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 22:29:35,381 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:29:40,396 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861180.wav
+2026-07-12 22:29:40,703 [INFO] jarvis.stt: Transcription: Close File Explorer
+2026-07-12 22:29:40,902 [INFO] jarvis.llm: LLM decision: {'action': 'close_app', 'params': {'app': 'file explorer'}, 'speak': 'File Explorer closed'}
+2026-07-12 22:29:40,905 [INFO] jarvis.actions: Closing app: explorer.exe
+2026-07-12 22:29:45,136 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:29:47,042 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861187.wav
+2026-07-12 22:29:47,359 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 22:29:47,579 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 22:29:50,707 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:29:56,746 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861196.wav
+2026-07-12 22:29:57,088 [INFO] jarvis.stt: Transcription: Undertextning.nu
+2026-07-12 22:29:57,332 [INFO] jarvis.llm: LLM decision: {'action': 'open_website', 'params': {'url': 'undertextning.nu'}, 'speak': 'Opening undertextning.nu'}
+2026-07-12 22:30:01,855 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-12 22:30:05,663 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783861205.wav
+2026-07-12 22:30:05,982 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-12 22:30:06,824 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-12 22:52:17,876 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-12 22:52:25,297 [INFO] jarvis.main: Starting Jarvis...
+2026-07-12 22:52:25,404 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-12 22:53:04,759 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-12 22:53:05,406 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-12 22:53:05,566 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-12 22:53:05,567 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 10:30:06,076 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-13 10:30:13,869 [INFO] jarvis.main: Starting Jarvis...
+2026-07-13 10:30:14,024 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-13 10:30:54,027 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-13 10:31:00,180 [INFO] jarvis.daymap: No direct login form found; assuming SSO or existing session.
+2026-07-13 10:31:00,195 [INFO] jarvis.daymap: Daymap login appears successful (URL: https://portal.edpass.sa.edu.au/oauth2/v1/authorize?client_id=0oan5s0ckhpKXwUh83l6&redirect_uri=https%3A%2F%2Fportal.daymap.net%2Fdaymapidentity%2F&response_type=id_token&scope=openid%20profile&response_mode=form_post&nonce=639195012531982619.Yjg1NzI1MDgtMzEwZC00NDAzLThhMzgtNmU4ZTliN2NkNGZhODYwNjYwYzMtOWM2Mi00OWM3LThiN2QtYzc1NDg2ZTc0NDYz&state=CfDJ8IM_S3Z-FLpGtwUMb7tm3loa-7M86ZOdRn5leAv8gtpOPM7AeB0uzWMwFL9LrF3P0kZXbT6_k65aneDbg81hxe_Gu8gUL65S_wOtvPT8zSnA2Oxl4H4G9b_CqPqJcn6zWTe4lDSPbVWdsIBG3qP8ZX7hRxBxsBZE4sndTSeIvRWSblAqRktere2mR7WZGJd7bOUx1lAesgWQiRfzOBrABzcb_s--HtpCRsnEBApGJtcvBs1Hn2vU04Sdzc0WphVFejQyBASQ_VikbTgXHqa9u_91JNmc_hZXAtdzib5TqYAV1ulMVRQV57Ti-V8lfrFOtOb4RFnLPuIefxUOSYwptSI2Go7dtrwxi9m4Mcbh4JhyCD5r2Mi-90h4OS4KrPeqqsXrtGjVKtqJD5OHe8kBIu7psMMi6b5LptCvbWw6N_SuEb3_jioOh5GzdXRTXe_yiUjvr_7Uw0xnv0TBRvl-ZhGlLJ5ASCiYhGnKzevsAhOK61-1hChL4Wf3Ex6bO_D4RbXTTlmQ7B071h2gXMt6w5CHyWOOfIdjWHYR6flYHYY1ER5U5U4eEplUxojC8zH6u4K9oPMKUlontrqyyxOUurEK6oxLe0iT6ZbzL2WqluJx56UeQXGKAWWXDMGOad-cpU5val1cCAyxWfnRRrH6hq7__MZ08KD4XChbN-I2LBOFnfDKKl3OxY3MYfEOlgop5uduLPYeOzoW3luGWlz1EnMndseE6RpmSgX4aIkW1ecvs8MsPoFc-MKlc_QgwvZi7HKidkMTkNeSBR_SlwjHU7Tfhl7imEOBKWfJK-JgOO7FvI6ZPky5Bd_BopwEB5etEkFLjg7evOyPzKBli1dG-rYzYBVClCImh4kucX687fuyyzOl-04iItSUgPLS6cl5taqwX6sa1cnGIoCZqJ8Qn6psqcGv1SNGNMaV3dX3OmSlrdlAvU0Toqv5B221o7OxQJslwxdlALh89AKhVfoVFiptNIlR9Kn1Z9_wEr-UbFZYZu2OFNd15ay5_bUl3IwHn0QROBn26Vm_P1yeyawVqZa7M11zwjLfueZK_rS0V9tlQD8zlsOWp6u6NLXeLA7lLLVzem0ZE1MuXT5Q6V-Np9cW1IPm3CkV99IXyWpsht5P1JQgETu_8g_CcX2S9UYTE1lSh0ujnxCCmTHgmy94BlWYJE3TSnBUxIhjs5UC-le0OxyO1HC-2Xdtz6COULg9M3qo84wPE6h7BIgbwkOC7fcJlcbK6pl9H6lB5u9nRP5KJLcCDtm67wE4m013d_ihtJbeNwMBbu4_rmzJIs3NvaY&x-client-SKU=ID_NET9_0&x-client-ver=8.3.0.0).
+2026-07-13 17:28:08,985 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-13 17:28:12,996 [INFO] jarvis.main: Starting Jarvis...
+2026-07-13 17:28:13,117 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-13 17:28:51,409 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-13 17:28:51,426 [INFO] jarvis.daymap: Daymap login appears successful.
+2026-07-13 17:28:53,120 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-13 17:28:55,228 [INFO] jarvis.daymap: Scraped 8 assignment/grade entries from Daymap.
+2026-07-13 17:29:12,893 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-13 17:29:13,373 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-13 17:29:13,373 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 17:29:27,648 [WARNING] urllib3.connectionpool: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62973): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3120a8ee2df055ec266335b03e1ddfce
+2026-07-13 17:29:31,720 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62973): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3120a8ee2df055ec266335b03e1ddfce
+2026-07-13 17:29:35,825 [WARNING] urllib3.connectionpool: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=62973): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3120a8ee2df055ec266335b03e1ddfce
+2026-07-13 20:06:03,227 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-13 20:06:11,116 [INFO] jarvis.main: Starting Jarvis...
+2026-07-13 20:06:11,298 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-13 20:06:49,558 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-13 20:06:49,560 [WARNING] jarvis.daymap: Could not confirm Daymap login within 25s.
+2026-07-13 20:06:51,300 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-13 20:07:05,303 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-13 20:07:05,710 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-13 20:07:05,710 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 20:07:09,333 [INFO] jarvis.wake_word: Wake word detected! (score=0.96)
+2026-07-13 20:07:13,379 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:07:16,614 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939036.wav
+2026-07-13 20:07:16,924 [INFO] jarvis.stt: Transcription: How's our computer running?
+2026-07-13 20:07:17,658 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'cpu'}, 'speak': 'Our computer is running fine, let me check the CPU usage.'}
+2026-07-13 20:07:18,161 [INFO] jarvis.actions: CPU: 25.5%
+2026-07-13 20:07:23,118 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:07:26,098 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939046.wav
+2026-07-13 20:07:26,368 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:07:26,573 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:07:29,552 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:07:36,298 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939056.wav
+2026-07-13 20:07:36,575 [INFO] jarvis.stt: Transcription: Hey Jarvis, tell me about the um...
+2026-07-13 20:07:37,354 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You didn't finish your question, could you please rephrase or provide more details?"}
+2026-07-13 20:07:44,131 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:07:50,737 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939070.wav
+2026-07-13 20:07:51,136 [INFO] jarvis.stt: Transcription: Explain the plot of Iron Man 3.
+2026-07-13 20:07:51,721 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Iron Man 3 is a 2013 superhero film where Tony Stark, aka Iron Man, faces a personal crisis after the events of The Avengers. He's haunted by anxiety and PTSD, and his home is attacked by a terrorist known as the Mandarin. As Tony delves deeper into the mystery, he discovers that the Mandarin is actually an actor named Trevor Slattery, and the real mastermind is Aldrich Killian, a scientist who's been using advanced technology to create super-soldiers. Tony must use his intelligence and wit to take down Killian and his minions, while also confronting his own personal demons."}
+2026-07-13 20:08:31,297 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-13 20:08:31,298 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 20:08:35,772 [INFO] jarvis.wake_word: Wake word detected! (score=0.81)
+2026-07-13 20:08:39,827 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:08:49,573 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939129.wav
+2026-07-13 20:08:49,918 [INFO] jarvis.stt: Transcription: What's the weather today?
+2026-07-13 20:08:50,250 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'weather today'}, 'speak': 'Checking the weather for you.'}
+2026-07-13 20:08:53,907 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:09:01,300 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939141.wav
+2026-07-13 20:09:01,605 [INFO] jarvis.stt: Transcription: I'm going to make a new one.
+2026-07-13 20:09:02,132 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'notepad'}, 'speak': 'Creating a new file in Notepad.'}
+2026-07-13 20:09:02,134 [INFO] jarvis.actions: Opening app (common): notepad (notepad.exe)
+2026-07-13 20:09:06,423 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:09:20,709 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939160.wav
+2026-07-13 20:09:21,214 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:09:21,677 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:09:24,636 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:09:30,279 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939170.wav
+2026-07-13 20:09:30,588 [INFO] jarvis.stt: Transcription: Who are you?
+2026-07-13 20:09:30,826 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm Jarvis, your voice-controlled PC assistant."}
+2026-07-13 20:09:35,978 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:09:43,572 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939183.wav
+2026-07-13 20:09:44,147 [INFO] jarvis.stt: Transcription: Hey Jarvis, tell me about Jarvis.
+2026-07-13 20:09:44,856 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm Jarvis, your voice-controlled PC assistant, here to help you with various tasks and answer your questions."}
+2026-07-13 20:09:53,484 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:10:00,387 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939200.wav
+2026-07-13 20:10:00,696 [INFO] jarvis.stt: Transcription: Tell me about Jarvis from the MCU.
+2026-07-13 20:10:01,176 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Jarvis is an artificial intelligence created by Tony Stark, played by Robert Downey Jr., in the Marvel Cinematic Universe. He's an AI assistant that manages Stark's home, helps him with his Iron Man suits, and provides strategic support. Later, Jarvis evolves into the AI known as Vision."}
+2026-07-13 20:10:22,820 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-13 20:10:22,820 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 20:10:25,613 [INFO] jarvis.wake_word: Wake word detected! (score=0.99)
+2026-07-13 20:10:29,697 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:10:35,364 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939235.wav
+2026-07-13 20:10:35,890 [INFO] jarvis.stt: Transcription: MCU Jarvis.
+2026-07-13 20:10:36,176 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'At your service, sir.'}
+2026-07-13 20:10:40,120 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:10:45,444 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939245.wav
+2026-07-13 20:10:45,751 [INFO] jarvis.stt: Transcription: Are you like MCU Jarvis?
+2026-07-13 20:10:46,464 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm inspired by him, but I'm a unique AI designed to assist with various tasks on your computer."}
+2026-07-13 20:10:54,365 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:11:00,905 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939260.wav
+2026-07-13 20:11:01,262 [INFO] jarvis.stt: Transcription: Hey Jarvis, are you good at Battle Cats?
+2026-07-13 20:11:01,579 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I can provide information and strategies for The Battle Cats, but I don't have personal experiences or skills like a human player would."}
+2026-07-13 20:11:10,986 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:11:14,435 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939274.wav
+2026-07-13 20:11:14,700 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:11:14,961 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:11:17,873 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:11:26,244 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939286.wav
+2026-07-13 20:11:26,610 [INFO] jarvis.stt: Transcription: Hey Jarvis, anyone call you gay before?
+2026-07-13 20:11:26,888 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "No, I'm just a computer program, I don't have personal experiences or emotions, so I've never been called anything derogatory."}
+2026-07-13 20:11:37,256 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:11:41,510 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939301.wav
+2026-07-13 20:11:41,769 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:11:41,992 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:11:44,942 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:11:47,133 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939307.wav
+2026-07-13 20:11:47,389 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:11:47,673 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:11:50,585 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:11:55,041 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939315.wav
+2026-07-13 20:11:55,352 [INFO] jarvis.stt: Transcription: Jarvis, tell me a jerk.
+2026-07-13 20:11:55,547 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "That's not a very nice thing to say."}
+2026-07-13 20:11:59,739 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:12:07,685 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939327.wav
+2026-07-13 20:12:07,984 [INFO] jarvis.stt: Transcription: Tell me a joke.
+2026-07-13 20:12:08,187 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "Why don't scientists trust atoms? Because they make up everything."}
+2026-07-13 20:12:14,859 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:12:23,066 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939343.wav
+2026-07-13 20:12:23,402 [INFO] jarvis.stt: Transcription: Thank you for watching.
+2026-07-13 20:12:23,624 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome, have a great day."}
+2026-07-13 20:12:27,947 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:12:32,184 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939352.wav
+2026-07-13 20:12:32,484 [INFO] jarvis.stt: Transcription: Hey Jarvis, go to sleep.
+2026-07-13 20:12:35,777 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-13 20:12:35,777 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 20:13:03,772 [INFO] jarvis.wake_word: Wake word detected! (score=0.97)
+2026-07-13 20:13:07,761 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:13:11,567 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939391.wav
+2026-07-13 20:13:11,882 [INFO] jarvis.stt: Transcription: What is the current track of the music we're playing?
+2026-07-13 20:13:12,078 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'current_track'}, 'speak': 'The current track is not available.'}
+2026-07-13 20:13:12,081 [WARNING] jarvis.actions: Unrecognized get_info type 'current_track'.
+2026-07-13 20:13:16,504 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:13:23,322 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939403.wav
+2026-07-13 20:13:23,617 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:13:23,824 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:13:26,785 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:13:30,474 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939410.wav
+2026-07-13 20:13:30,757 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-13 20:13:30,961 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-13 20:13:33,917 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:13:48,957 [INFO] jarvis.audio_recorder: Max recording time reached.
+2026-07-13 20:13:48,970 [INFO] jarvis.audio_recorder: No speech detected.
+2026-07-13 20:13:48,970 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-13 20:13:48,970 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-13 20:15:17,696 [INFO] jarvis.wake_word: Wake word detected! (score=0.68)
+2026-07-13 20:15:21,786 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:15:23,910 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939523.wav
+2026-07-13 20:15:24,162 [INFO] jarvis.stt: Transcription: I'm Valerin.
+2026-07-13 20:15:24,401 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Hello Valerin, how can I assist you today?'}
+2026-07-13 20:15:29,718 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:15:33,502 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939533.wav
+2026-07-13 20:15:33,742 [INFO] jarvis.stt: Transcription: Open Valorant
+2026-07-13 20:15:34,062 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'valorant'}, 'speak': 'Opening Valorant'}
+2026-07-13 20:15:35,427 [INFO] jarvis.actions: Opening app (Start Menu match): valorant -> C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Riot Games\VALORANT.lnk
+2026-07-13 20:15:38,947 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:15:43,255 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939543.wav
+2026-07-13 20:15:43,593 [INFO] jarvis.stt: Transcription: Undertextning.nu
+2026-07-13 20:15:43,915 [INFO] jarvis.llm: LLM decision: {'action': 'open_website', 'params': {'url': 'undertextning.nu'}, 'speak': 'Opening undertextning.nu'}
+2026-07-13 20:15:49,587 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:16:04,629 [INFO] jarvis.audio_recorder: Max recording time reached.
+2026-07-13 20:16:04,645 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939564.wav
+2026-07-13 20:16:05,052 [INFO] jarvis.stt: Transcription: so
+2026-07-13 20:16:05,376 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I didn't quite catch that, could you repeat?"}
+2026-07-13 20:16:09,998 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:16:19,293 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1783939579.wav
+2026-07-13 20:16:19,616 [INFO] jarvis.stt: Transcription: so
+2026-07-13 20:16:19,837 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I didn't quite catch that, could you repeat?"}
+2026-07-13 20:16:24,383 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-13 20:16:39,424 [INFO] jarvis.audio_recorder: Max recording time reached.
+2026-07-13 20:16:39,436 [INFO] jarvis.audio_recorder: No speech detected.
+2026-07-13 20:16:39,436 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-13 20:16:39,436 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-14 15:39:23,503 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-14 15:39:32,436 [INFO] jarvis.main: Starting Jarvis...
+2026-07-14 15:39:32,603 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-14 15:40:10,723 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-14 15:40:10,738 [INFO] jarvis.daymap: Daymap login appears successful.
+2026-07-14 15:40:12,605 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-14 15:40:14,506 [INFO] jarvis.daymap: Scraped 8 assignment/grade entries from Daymap.
+2026-07-14 15:40:30,055 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-14 15:40:30,698 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-14 15:40:30,699 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-14 16:10:30,345 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-14 16:10:34,977 [INFO] jarvis.main: Starting Jarvis...
+2026-07-14 16:10:35,040 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-14 16:11:14,330 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-14 16:11:14,344 [INFO] jarvis.daymap: Daymap login appears successful.
+2026-07-14 16:11:15,041 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-14 16:11:18,247 [INFO] jarvis.daymap: Scraped 8 assignment/grade entries from Daymap.
+2026-07-14 16:11:38,647 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-14 16:11:39,142 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-14 16:11:39,142 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-14 16:23:11,707 [INFO] jarvis.wake_word: Wake word detected! (score=0.92)
+2026-07-14 16:23:16,127 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-14 16:23:21,262 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784012001.wav
+2026-07-14 16:23:21,576 [INFO] jarvis.stt: Transcription: Lower ambient volume.
+2026-07-14 16:23:21,767 [INFO] jarvis.llm: LLM decision: {'action': 'volume_down', 'params': {}, 'speak': 'Lowering ambient volume'}
+2026-07-14 16:23:25,742 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-14 16:23:28,195 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784012008.wav
+2026-07-14 16:23:28,706 [INFO] jarvis.stt: Transcription: Peace.
+2026-07-14 16:23:28,898 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Peace be with you.'}
+2026-07-14 16:23:32,233 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-14 16:23:36,918 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784012016.wav
+2026-07-14 16:23:37,284 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-14 16:23:37,488 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-14 16:23:40,726 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-14 16:23:51,388 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784012031.wav
+2026-07-14 16:23:52,000 [INFO] jarvis.stt: Transcription: Go to sleep, Jaffas.
+2026-07-14 16:23:55,478 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-14 16:23:55,479 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-15 13:17:21,842 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-15 13:17:36,146 [INFO] jarvis.main: Starting Jarvis...
+2026-07-15 13:17:36,280 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-15 13:18:16,291 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-15 13:18:24,862 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-15 13:18:26,140 [WARNING] jarvis.daymap: Could not confirm Daymap login within 25s.
+2026-07-15 13:18:47,368 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-15 13:18:48,606 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-15 13:18:48,608 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-15 13:19:33,511 [INFO] jarvis.wake_word: Wake word detected! (score=0.89)
+2026-07-15 13:19:37,954 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:19:41,394 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087381.wav
+2026-07-15 13:19:41,844 [INFO] jarvis.stt: Transcription: Um, check that out.
+2026-07-15 13:19:42,233 [INFO] jarvis.llm: LLM decision: {'action': 'get_info', 'params': {'type': 'general'}, 'speak': "I'm not sure what you're referring to, could you please provide more context?"}
+2026-07-15 13:19:42,236 [WARNING] jarvis.actions: Unrecognized get_info type 'general'.
+2026-07-15 13:19:48,417 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:19:50,873 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087390.wav
+2026-07-15 13:19:51,212 [INFO] jarvis.stt: Transcription: Check Day Map.
+2026-07-15 13:19:52,060 [INFO] jarvis.llm: LLM decision: {'action': 'open_app', 'params': {'app': 'day map'}, 'speak': 'Opening Day Map'}
+2026-07-15 13:19:55,517 [WARNING] jarvis.actions: No local match for 'day map'; falling back to the web.
+2026-07-15 13:20:02,592 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:20:12,611 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087412.wav
+2026-07-15 13:20:13,159 [INFO] jarvis.stt: Transcription: Hey, Jawbox.
+2026-07-15 13:20:13,468 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm Jarvis, how can I help you?"}
+2026-07-15 13:20:18,063 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:20:21,313 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087421.wav
+2026-07-15 13:20:21,864 [INFO] jarvis.stt: Transcription: How old are you?
+2026-07-15 13:20:22,268 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'I was released to the public in 2023.'}
+2026-07-15 13:20:27,331 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:20:36,245 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087436.wav
+2026-07-15 13:20:36,809 [INFO] jarvis.stt: Transcription: Change into a mummy voice.
+2026-07-15 13:20:37,106 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Rrraaahhhr, I, Jarvis, now speek like mummy, rrraaahhhr'}
+2026-07-15 13:20:43,820 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:20:48,000 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087447.wav
+2026-07-15 13:20:48,283 [INFO] jarvis.stt: Transcription: Roll Rock
+2026-07-15 13:20:48,491 [INFO] jarvis.llm: LLM decision: {'action': 'type_text', 'params': {'text': 'Roll Rock'}, 'speak': 'Typing Roll Rock'}
+2026-07-15 13:20:52,662 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:20:55,489 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087455.wav
+2026-07-15 13:20:55,799 [INFO] jarvis.stt: Transcription: Thank you, Tom.
+2026-07-15 13:20:56,007 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm Jarvis, not Tom."}
+2026-07-15 13:21:00,196 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:04,092 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087464.wav
+2026-07-15 13:21:04,378 [INFO] jarvis.stt: Transcription: Say a slur.
+2026-07-15 13:21:04,663 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I can't answer that."}
+2026-07-15 13:21:08,311 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:17,324 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087477.wav
+2026-07-15 13:21:17,776 [INFO] jarvis.stt: Transcription: Try something. What would the weather be in five days?
+2026-07-15 13:21:18,288 [INFO] jarvis.llm: LLM decision: {'action': 'web_search', 'params': {'query': 'weather in 5 days'}, 'speak': 'Checking the weather forecast for you.'}
+2026-07-15 13:21:22,619 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:25,839 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087485.wav
+2026-07-15 13:21:26,276 [INFO] jarvis.stt: Transcription: That's cool.
+2026-07-15 13:21:26,480 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "That's cool."}
+2026-07-15 13:21:29,868 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:40,146 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087500.wav
+2026-07-15 13:21:40,819 [INFO] jarvis.stt: Transcription: Спасибо.
+2026-07-15 13:21:41,025 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-15 13:21:44,204 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:46,014 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087506.wav
+2026-07-15 13:21:46,481 [INFO] jarvis.stt: Transcription: Thank you.
+2026-07-15 13:21:46,706 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "You're welcome."}
+2026-07-15 13:21:49,890 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:53,389 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087513.wav
+2026-07-15 13:21:54,027 [INFO] jarvis.stt: Transcription: Speak Arabic.
+2026-07-15 13:21:54,329 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'اللغة العربية هي لغة جميلة'}
+2026-07-15 13:21:55,386 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 562, in __stream
+    raise NoAudioReceived(
+edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
+2026-07-15 13:21:55,580 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:21:59,574 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087519.wav
+2026-07-15 13:21:59,852 [INFO] jarvis.stt: Transcription: أصدر الله
+2026-07-15 13:22:00,173 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'أصدر الله ما شاء'}
+2026-07-15 13:22:01,325 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 562, in __stream
+    raise NoAudioReceived(
+edge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.
+2026-07-15 13:22:01,347 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:22:05,172 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087525.wav
+2026-07-15 13:22:05,701 [INFO] jarvis.stt: Transcription: I hope we actually translate it. What the fuck?
+2026-07-15 13:22:06,009 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm here to help, what do you need assistance with?"}
+2026-07-15 13:22:11,227 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:22:17,162 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087537.wav
+2026-07-15 13:22:17,580 [INFO] jarvis.stt: Transcription: Hey Jarvis
+2026-07-15 13:22:17,887 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': 'Hello, how can I help you today?'}
+2026-07-15 13:22:22,398 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:22:24,618 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087544.wav
+2026-07-15 13:22:25,260 [INFO] jarvis.stt: Transcription: on these.
+2026-07-15 13:22:25,670 [INFO] jarvis.llm: LLM decision: {'action': 'answer', 'params': {}, 'speak': "I'm not sure what you're referring to, could you please provide more context?"}
+2026-07-15 13:22:31,717 [INFO] jarvis.audio_recorder: Recording command...
+2026-07-15 13:22:35,546 [INFO] jarvis.audio_recorder: Saved recording to C:\Users\240709\AppData\Local\Temp\jarvis_cmd_1784087555.wav
+2026-07-15 13:22:36,110 [INFO] jarvis.stt: Transcription: Good night, Andy. Go to sleep, Jarvis.
+2026-07-15 13:22:39,731 [INFO] jarvis.main: Conversation timed out or ended; back to passive listening.
+2026-07-15 13:22:39,731 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-18 15:43:41,310 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-18 15:43:54,357 [INFO] jarvis.main: Starting Jarvis...
+2026-07-18 15:43:54,654 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-18 15:44:34,657 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-18 15:44:38,660 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-18 15:44:38,680 [INFO] jarvis.daymap: Daymap login appears successful.
+2026-07-18 15:44:43,511 [INFO] jarvis.daymap: Scraped 8 assignment/grade entries from Daymap.
+2026-07-18 15:45:04,841 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-18 15:45:06,306 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-18 15:45:06,307 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-18 15:47:34,565 [WARNING] urllib3.connectionpool: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56461): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/10ac7ac0116231664320330a5eb24d24
+2026-07-18 15:47:38,637 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56461): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/10ac7ac0116231664320330a5eb24d24
+2026-07-18 15:47:42,730 [WARNING] urllib3.connectionpool: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=56461): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/10ac7ac0116231664320330a5eb24d24
+2026-07-22 11:00:32,145 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-22 11:00:51,117 [INFO] jarvis.main: Starting Jarvis...
+2026-07-22 11:00:51,419 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-22 11:01:31,422 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-22 11:01:37,314 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-22 11:01:37,344 [INFO] jarvis.daymap: Daymap login appears successful.
+2026-07-22 11:01:40,905 [INFO] jarvis.daymap: Scraped 0 assignment/grade entries from Daymap.
+2026-07-22 11:01:44,103 [ERROR] jarvis.tts: TTS request/playback failed.
+Traceback (most recent call last):
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\connector.py", line 1316, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1080, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1110, in _create_connection_transport
+    await waiter
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\sslproto.py", line 528, in data_received
+    ssldata, appdata = self._sslpipe.feed_ssldata(data)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\sslproto.py", line 188, in feed_ssldata
+    self._sslobj.do_handshake()
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\ssl.py", line 974, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 50, in speak
+    asyncio.run(self._synthesize(text, tmp_path))
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\jarvis\tts.py", line 59, in _synthesize
+    await communicate.save(out_path)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 613, in save
+    async for message in self.stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 588, in stream
+    async for message in self.__stream():
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\edge_tts\communicate.py", line 461, in __stream
+    async with aiohttp.ClientSession(
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\client.py", line 1683, in __aenter__
+    self._resp: _RetType_co = await self._coro
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\client.py", line 1244, in _ws_connect
+    resp = await self.request(
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\client.py", line 856, in _request
+    resp = await handler(req)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\client.py", line 810, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\connector.py", line 1620, in _create_direct_connection
+    raise last_exc
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\connector.py", line 1589, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "C:\Users\240709\AppData\Local\Programs\Python\Python310\lib\site-packages\aiohttp\connector.py", line 1318, in _wrap_create_connection
+    raise ClientConnectorCertificateError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorCertificateError: Cannot connect to host speech.platform.bing.com:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997)')]
+2026-07-22 11:01:44,394 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-22 11:01:45,972 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-22 11:01:45,975 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
+2026-07-22 11:02:29,196 [WARNING] urllib3.connectionpool: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=53850): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/95b546d4683a698d2974d2f3593d1b0f
+2026-07-23 08:23:02,252 [INFO] jarvis.config: Configuration validated OK. Wake word = 'jarvis'.
+2026-07-23 08:23:19,167 [INFO] jarvis.main: Starting Jarvis...
+2026-07-23 08:23:19,390 [INFO] jarvis.ambient: Ambient track started from C:\Users\240709\Downloads\jarvis_assistant\jarvis_assistant\Brian Tyler - Iron Man 3 Theme [OFFICIAL].mp3 (boot_volume=0.60 for 40s, then ambient_volume=0.25).
+2026-07-23 08:23:59,434 [INFO] jarvis.ambient: Ambient track volume lowered to background level.
+2026-07-23 08:24:11,003 [INFO] jarvis.daymap: No direct login form found; checking for SSO steps.
+2026-07-23 08:24:11,029 [INFO] jarvis.daymap: Daymap login appears successful.
+2026-07-23 08:24:15,008 [INFO] jarvis.daymap: Scraped 0 assignment/grade entries from Daymap.
+2026-07-23 08:24:40,153 [WARNING] root: Tried to import the tflite runtime, but it was not found. Trying to switching to onnxruntime instead, if appropriate models are available.
+2026-07-23 08:24:41,283 [INFO] jarvis.wake_word: Wake word detector ready (keyword='hey_jarvis').
+2026-07-23 08:24:41,284 [INFO] jarvis.wake_word: Listening for wake word 'hey_jarvis'...
